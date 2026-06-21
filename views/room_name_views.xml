@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id = "room_name_form_view" model="ir.ui.view">
+            <field name="name">room.name.form</field>
+            <field name="model">room.name</field>
+            <field name="arch" type="xml">
+                <form string="Room Name">
+                    <sheet>
+                    <group>
+                        <field name="name"/>
+                    </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id = "room_name_tree_view" model="ir.ui.view">
+            <field name="name">room.name.tree</field>
+            <field name="model">room.name</field>
+            <field name="arch" type="xml">
+                <list string="Room Name">
+                    <field name="name"/>
+                </list>
+            </field>
+        </record>
+
+        <record id = "room_name_action" model="ir.actions.act_window">
+            <field name="name">Room Name</field>
+            <field name="res_model">room.name</field>
+            <field name="view_mode">form</field>
+        </record>
+
+        <menuitem id="room_name_menu"
+                    name="Room Name"
+                    parent="hotel_configuration_menu"
+                    action="room_name_action"
+                    sequence="2"/>
+    </data>
+</odoo>
