@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <data>
-
         <menuitem id="main_menu_hotel_management_system_root"
                   name="Hotel Management System"
+                  web_icon="hotel_management_system,static/description/icon.png"
                   sequence="1"/>
 
          <menuitem id="hotel_configuration_menu"
@@ -11,6 +11,5 @@
                   parent="main_menu_hotel_management_system_root"
                   sequence="100"/>
 
-       
-    </data>
+      </data>
 </odoo>

@@ -7,3 +7,5 @@ class HotelFloors(models.Model):
     name = fields.Char(string='Floor Name', required=True)
     floor_number = fields.Integer(string='Floor Number', required=True)
     manager_name = fields.Char(string='Manager Name')
+    
+    floor_manager = fields.Many2one('res.users')

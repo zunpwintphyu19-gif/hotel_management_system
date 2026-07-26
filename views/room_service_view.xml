@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+
+        <record id = "room_service_tree_view" model="ir.ui.view">
+            <field name="name">room.service.list</field>
+            <field name="model">room.service</field>
+            <field name="arch" type="xml">
+                <list editable="bottom">
+                    <field name="name"/>
+                    <field name="unit_price"/>
+                    <field name="tax_ids"/>
+                </list>
+            </field>
+        </record>
+
+        <record id = "room_service_action" model="ir.actions.act_window">
+            <field name="name">Room Service</field>
+            <field name="res_model">room.service</field>
+            <field name="view_mode">list</field>
+        </record>
+
+        <menuitem id="room_service_menu"
+                    name="Room Service"
+                    parent="hotel_configuration_menu"
+                    action="room_service_action"
+                    sequence="3"/>
+    </data>
+</odoo>
