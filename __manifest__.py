@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "hotel_management_system",
+    'name': "hotel_management_system_update",
 
     'summary': "Short (1 phrase/line) summary of the module's purpose",
 
@@ -18,7 +18,7 @@ Long description of module's purpose
     'version': '0.1',
 
     # any module necessary for this one to work correctly
-    'depends': ['base'],
+    'depends': ['base', 'product', 'mail', 'accountant'],
 
     # always loaded
     'data': [
@@ -26,6 +26,8 @@ Long description of module's purpose
         'views/menu_root.xml',
         'views/hotel_floor_views.xml',
         'views/room_name_views.xml',
+        'views/room_service_view.xml',
+        'views/room_booking_view.xml',
     ],
     # only loaded in demonstration mode
     'demo': [
